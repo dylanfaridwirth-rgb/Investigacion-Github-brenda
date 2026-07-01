@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Investigación - GitHub y Datos de Usuario</title>
+
+<style>
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    color:white;
+    background: radial-gradient(circle at top, #0f172a, #020617);
+    overflow-x:hidden;
+}
+
+/* EFECTO ONDAS TIPO PS5 */
+body::before{
+    content:"";
+    position:fixed;
+    width:200%;
+    height:200%;
+    background: linear-gradient(120deg, #3b82f6, #9333ea, #06b6d4);
+    opacity:0.15;
+    animation: mover 15s infinite linear;
+}
+
+@keyframes mover{
+    0%{transform:translateX(0) rotate(0deg);}
+    100%{transform:translateX(-25%) rotate(360deg);}
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    padding:40px 20px;
+    position:relative;
+    z-index:2;
+}
+
+h1{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:30px;
+    color:#60a5fa;
+}
+
+h2{
+    margin-top:40px;
+    color:#38bdf8;
+    border-left:4px solid #3b82f6;
+    padding-left:10px;
+}
+
+p{
+    line-height:1.6;
+}
+
+ul{
+    margin-left:20px;
+}
+
+.card{
+    background: rgba(255,255,255,0.05);
+    border-radius:15px;
+    padding:20px;
+    margin-top:20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+footer{
+    text-align:center;
+    margin-top:40px;
+    opacity:0.6;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>GitHub y Almacenamiento de Datos</h1>
+
+<div class="card">
+<h2>1. GitHub y repositorios</h2>
+<p>GitHub es una plataforma basada en la nube que permite a los desarrolladores almacenar, gestionar y compartir código mediante repositorios. Utiliza el sistema de control de versiones Git, lo que facilita el seguimiento de cambios en los proyectos.</p>
+
+<p>Un repositorio es un espacio donde se guarda todo el código de una aplicación, incluyendo archivos, historial de cambios y versiones del proyecto.</p>
+
+<b>Características principales:</b>
+<ul>
+<li>Control de versiones</li>
+<li>Trabajo colaborativo</li>
+<li>Respaldo del código en la nube</li>
+<li>Organización de proyectos</li>
+</ul>
+
+<b>Importancia:</b>
+<p>GitHub permite a los desarrolladores trabajar en equipo, evitar la pérdida de información y mantener un historial ordenado de modificaciones.</p>
+</div>
+
+<div class="card">
+<h2>2. Almacenamiento de datos de usuario</h2>
+<p>En el desarrollo de aplicaciones web, es necesario guardar información de los usuarios para mejorar la experiencia, mantener sesiones activas y proteger datos importantes.</p>
+
+<b>Datos que se pueden almacenar:</b>
+<ul>
+<li>Nombre de usuario</li>
+<li>Preferencias</li>
+<li>Estado de sesión</li>
+<li>Información de navegación</li>
+</ul>
+
+<p>Los métodos principales son cookies y sesiones.</p>
+</div>
+
+<div class="card">
+<h2>3. Uso de cookies</h2>
+<p>Las cookies son pequeños archivos de texto que se almacenan en el navegador del usuario.</p>
+
+<b>Funciones:</b>
+<ul>
+<li>Recordar inicio de sesión</li>
+<li>Guardar preferencias</li>
+<li>Rastrear comportamiento</li>
+</ul>
+
+<b>Características:</b>
+<ul>
+<li>Se almacenan en el navegador</li>
+<li>Tienen fecha de expiración</li>
+<li>Accesibles con JavaScript</li>
+</ul>
+
+<b>Ventajas:</b>
+<ul>
+<li>Fáciles de usar</li>
+<li>Persistentes</li>
+</ul>
+
+<b>Desventajas:</b>
+<ul>
+<li>Menor seguridad</li>
+<li>Pueden eliminarse</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>4. Creación de sesiones</h2>
+<p>Las sesiones permiten identificar a un usuario mientras navega en una aplicación web. Se almacenan en el servidor.</p>
+
+<b>Funcionamiento:</b>
+<ul>
+<li>El usuario inicia sesión</li>
+<li>El servidor crea una sesión</li>
+<li>Se asigna un ID único</li>
+<li>Se mantiene el estado del usuario</li>
+</ul>
+
+<b>Funciones:</b>
+<ul>
+<li>Autenticación</li>
+<li>Datos temporales</li>
+<li>Mayor seguridad</li>
+</ul>
+
+<b>Ventajas:</b>
+<ul>
+<li>Más seguras que cookies</li>
+<li>No se guardan en el navegador</li>
+</ul>
+
+<b>Desventajas:</b>
+<ul>
+<li>Uso de recursos del servidor</li>
+<li>Expiran</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>5. Eliminación de sesiones</h2>
+<p>Eliminar una sesión significa cerrar la sesión del usuario y borrar sus datos.</p>
+
+<b>Cuándo ocurre:</b>
+<ul>
+<li>Al cerrar sesión</li>
+<li>Por inactividad</li>
+<li>Por seguridad</li>
+</ul>
+
+<b>Importancia:</b>
+<ul>
+<li>Protege datos</li>
+<li>Evita accesos indebidos</li>
+<li>Mantiene seguridad</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Conclusión</h2>
+<p>GitHub facilita la organización de proyectos mediante repositorios. Las cookies y sesiones permiten guardar datos del usuario, mejorar la experiencia y garantizar seguridad en aplicaciones web modernas.</p>
+</div>
+
+<footer>
+<p>Proyecto Web - Programación</p>
+</footer>
+
+</div>
+
+</body>
+</html>
